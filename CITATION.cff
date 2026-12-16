@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the Zenodo record after it has been published."
+title: "DirtyBench: LLM Data Agents and Dirty Warehouse Data"
+type: software
+authors:
+  - family-names: Kalra
+    given-names: Hitashi
+    affiliation: Drexel University, College of Computing and Informatics
+repository-code: "https://github.com/hitashikalra/dirtybench"
