@@ -1,0 +1,11 @@
+{
+  "name": "frontier_example",
+  "description": "Example: add API models. Set ANTHROPIC_API_KEY / OPENAI_API_KEY in your shell first. Use the model IDs your provider lists.",
+  "models": [
+    {"backend": "anthropic", "model": "claude-sonnet-5-5", "workers": 4},
+    {"backend": "anthropic", "model": "claude-haiku-5-5", "workers": 4}
+  ],
+  "conditions": ["base", "skeptic", "profile", "auto_profile"],
+  "variants": "all",
+  "questions": "all"
+}

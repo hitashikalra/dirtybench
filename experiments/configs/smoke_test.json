@@ -1,0 +1,8 @@
+{
+  "name": "smoke_test",
+  "description": "One task, to check that the model server and harness work.",
+  "models": [{"backend": "ollama", "model": "qwen2.5:7b", "workers": 1}],
+  "conditions": ["base"],
+  "variants": ["clean"],
+  "questions": ["Q01"]
+}

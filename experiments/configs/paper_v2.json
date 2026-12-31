@@ -1,0 +1,15 @@
+{
+  "name": "paper_v2",
+  "description": "Configuration used for every result in the paper: 2 models x 20 questions x 9 warehouse variants x 4 conditions = 1,440 tasks.",
+  "models": [
+    {"backend": "ollama", "model": "qwen2.5:7b", "workers": 2},
+    {"backend": "ollama", "model": "llama3.1:8b", "workers": 2}
+  ],
+  "conditions": ["base", "skeptic", "profile", "auto_profile"],
+  "variants": ["clean", "duplicate_load", "unit_drift", "scd2_history", "soft_delete", "currency_mix",
+               "test_accounts", "discount_scale", "combined"],
+  "questions": "all",
+  "agent": {"temperature": 0, "max_steps": 10, "max_rows_returned": 30, "num_ctx": 16384, "output": "json"},
+  "scoring": {"relative_tolerance": 0.005},
+  "data": {"source": "TPC-H via tpchgen-cli", "scale_factor": 0.02}
+}

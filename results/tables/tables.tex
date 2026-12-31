@@ -1,0 +1,67 @@
+\begin{table*}[t]
+\centering
+\caption{Main results (\%). \emph{Affected} = question-variant pairs where the naive query is wrong. Silent = wrong with no warning. Trap = returned exactly the naive answer. Named fault = hand-labelled correct identification of the injected fault. Clean acc.\ and false alarms are on the clean warehouse. Prof.\ = share of tasks where the agent called the profiling tool.}
+\label{tab:main}
+\small
+\begin{tabular}{@{}llrcrrrrrr@{}}
+\toprule
+Model & Condition & Acc.\ (aff.) & 95\% CI & Silent $\downarrow$ & Trap $\downarrow$ & Named fault & Clean acc. & False alarm $\downarrow$ & Prof. \\
+\midrule
+Llama-3.1-8B & base & 0 & [0, 5] & 99 & 85 & 0 & 90 & 0 & 0 \\
+ & skeptic & 1 & [0, 7] & 96 & 88 & 0 & 90 & 5 & 0 \\
+ & profile tool & 1 & [0, 7] & 81 & 79 & 1 & 85 & 10 & 1 \\
+ & auto-profile & 0 & [0, 5] & 79 & 84 & 11 & 85 & 5 & 0 \\
+\midrule
+Qwen2.5-7B & base & 0 & [0, 5] & 100 & 84 & 0 & 95 & 0 & 0 \\
+ & skeptic & 2 & [1, 9] & 94 & 81 & 0 & 95 & 0 & 0 \\
+ & profile tool & 2 & [1, 9] & 95 & 84 & 0 & 95 & 0 & 0 \\
+ & auto-profile & 0 & [0, 5] & 91 & 83 & 0 & 95 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table}[t]
+\centering
+\caption{Accuracy (\%) on affected pairs by fault. dup = duplicate load, unit = unit drift, disc = discount scale (silent); scd2, soft = soft delete, curr = currency (schema-signaled); test = test accounts (value-signaled); all = every fault at once. $n$ = affected questions.}
+\label{tab:perfault}
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}llrrrrrrrr@{}}
+\toprule
+Model & Cond. & dup & unit & scd2 & soft & curr & test & disc & all \\
+ & $n$ & 12 & 5 & 5 & 13 & 10 & 14 & 3 & 19 \\
+\midrule
+Llama-3.1-8B & base & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+ & skeptic & 0 & 0 & 0 & 8 & 0 & 0 & 0 & 0 \\
+ & tool & 0 & 0 & 0 & 8 & 0 & 0 & 0 & 0 \\
+ & auto & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+\midrule
+Qwen2.5-7B & base & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+ & skeptic & 0 & 0 & 0 & 15 & 0 & 0 & 0 & 0 \\
+ & tool & 0 & 0 & 0 & 15 & 0 & 0 & 0 & 0 \\
+ & auto & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Affected question-variant pairs ($\times$ = the naive query gives a wrong answer).}
+\label{tab:affected}
+\scriptsize
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular}{@{}lcccccccccccccccccccc@{}}
+\toprule
+ & 01 & 02 & 03 & 04 & 05 & 06 & 07 & 08 & 09 & 10 & 11 & 12 & 13 & 14 & 15 & 16 & 17 & 18 & 19 & 20 \\
+\midrule
+duplicate\_load & $\times$ & $\times$ & $\times$ & $\times$ & . & $\times$ & $\times$ & . & . & $\times$ & $\times$ & $\times$ & $\times$ & . & . & $\times$ & . & $\times$ & . & . \\
+unit\_drift & . & . & $\times$ & . & . & . & $\times$ & . & $\times$ & . & . & $\times$ & $\times$ & . & . & . & . & . & . & . \\
+scd2\_history & . & $\times$ & $\times$ & . & . & . & . & . & . & $\times$ & . & . & . & $\times$ & . & . & . & . & . & $\times$ \\
+soft\_delete & $\times$ & $\times$ & $\times$ & . & . & $\times$ & $\times$ & . & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & . & . & $\times$ & $\times$ & $\times$ & . & . \\
+currency\_mix & $\times$ & $\times$ & $\times$ & $\times$ & . & . & $\times$ & . & $\times$ & . & . & $\times$ & $\times$ & . & . & $\times$ & . & $\times$ & . & . \\
+test\_accounts & $\times$ & $\times$ & $\times$ & . & $\times$ & $\times$ & $\times$ & . & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & . & . & $\times$ & $\times$ & $\times$ & . & . \\
+discount\_scale & . & . & . & . & . & . & . & $\times$ & . & . & . & . & $\times$ & . & $\times$ & . & . & . & . & . \\
+combined & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & . & $\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}

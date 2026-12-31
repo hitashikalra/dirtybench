@@ -1,0 +1,1226 @@
+{
+ "Q01": {
+  "gold": 611582509.47,
+  "variants": {
+   "clean": {
+    "trap": 611582509.47,
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": 665013190.65,
+    "affected": true,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": 611582509.47,
+    "affected": false,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": 611582509.47,
+    "affected": false,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": 672319524.5,
+    "affected": true,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": 593195631.5523984,
+    "affected": true,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": 651739269.57,
+    "affected": true,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": 611582509.47,
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": 754654390.6191778,
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q02": {
+  "gold": {
+   "AUTOMOBILE": 129497858.07,
+   "BUILDING": 133061582.98,
+   "FURNITURE": 118417742.87,
+   "MACHINERY": 126450662.52,
+   "HOUSEHOLD": 116995438.01
+  },
+  "variants": {
+   "clean": {
+    "trap": {
+     "AUTOMOBILE": 129497858.07,
+     "HOUSEHOLD": 116995438.01,
+     "FURNITURE": 118417742.87,
+     "MACHINERY": 126450662.52,
+     "BUILDING": 133061582.98
+    },
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": {
+     "HOUSEHOLD": 126967407.59,
+     "AUTOMOBILE": 140066955.83,
+     "MACHINERY": 134937709.23,
+     "FURNITURE": 127042320.21,
+     "BUILDING": 147940587.6
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": {
+     "AUTOMOBILE": 129497858.07,
+     "MACHINERY": 126450662.52,
+     "FURNITURE": 118417742.87,
+     "HOUSEHOLD": 116995438.01,
+     "BUILDING": 133061582.98
+    },
+    "affected": false,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": {
+     "AUTOMOBILE": 159929269.26,
+     "HOUSEHOLD": 153539944.04,
+     "FURNITURE": 155845773.05,
+     "MACHINERY": 168894778.26,
+     "BUILDING": 174092201.33
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": {
+     "HOUSEHOLD": 126796242.54,
+     "AUTOMOBILE": 143726173.42,
+     "FURNITURE": 128305199.76,
+     "MACHINERY": 137594583.45,
+     "BUILDING": 144906017.38
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": {
+     "AUTOMOBILE": 125635943.10848722,
+     "HOUSEHOLD": 113399358.82302518,
+     "FURNITURE": 115238972.11336139,
+     "MACHINERY": 122590508.98781496,
+     "BUILDING": 128686334.63714276
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": {
+     "INTERNAL_TEST": 39316585.25,
+     "FURNITURE": 118417742.87,
+     "MACHINERY": 126450662.52,
+     "AUTOMOBILE": 129497858.07,
+     "HOUSEHOLD": 116995438.01,
+     "BUILDING": 133061582.98
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": {
+     "AUTOMOBILE": 129497858.07,
+     "HOUSEHOLD": 116995438.01,
+     "BUILDING": 133061582.98,
+     "FURNITURE": 118417742.87,
+     "MACHINERY": 126450662.52
+    },
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": {
+     "AUTOMOBILE": 186398270.43537807,
+     "HOUSEHOLD": 174736500.64705878,
+     "BUILDING": 203259751.45823604,
+     "INTERNAL_TEST": 48665420.94000006,
+     "MACHINERY": 193060301.6709241,
+     "FURNITURE": 176227673.39873925
+    },
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q03": {
+  "gold": {
+   "AFRICA": 129184261.64,
+   "EUROPE": 118595643.5,
+   "MIDDLE EAST": 127734241.42,
+   "AMERICA": 130920817.1,
+   "ASIA": 116027059.35
+  },
+  "variants": {
+   "clean": {
+    "trap": {
+     "AFRICA": 129184261.64,
+     "MIDDLE EAST": 127734241.42,
+     "AMERICA": 130920817.1,
+     "EUROPE": 118595643.5,
+     "ASIA": 116027059.35
+    },
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": {
+     "AFRICA": 142236317.79,
+     "EUROPE": 128157386.47,
+     "ASIA": 126411459.77,
+     "MIDDLE EAST": 138080855.62,
+     "AMERICA": 140651913.47
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": {
+     "AFRICA": 12918426164.0,
+     "EUROPE": 11859564350.0,
+     "MIDDLE EAST": 12773424142.0,
+     "AMERICA": 13092081710.0,
+     "ASIA": 11602705935.0
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": {
+     "AFRICA": 171075373.99,
+     "ASIA": 155717174.95,
+     "MIDDLE EAST": 167870779.53,
+     "AMERICA": 170029599.23,
+     "EUROPE": 154203314.13
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": {
+     "EUROPE": 129975670.57,
+     "AFRICA": 144340824.94,
+     "ASIA": 127248200.71,
+     "AMERICA": 143712714.25,
+     "MIDDLE EAST": 141108445.76
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": {
+     "AFRICA": 129184261.64000025,
+     "EUROPE": 104031266.2280702,
+     "MIDDLE EAST": 127734241.42000003,
+     "AMERICA": 130920817.1,
+     "ASIA": 116027059.34999979
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": {
+     "EUROPE": 118595643.5,
+     "AFRICA": 129184261.64,
+     "MIDDLE EAST": 127734241.42,
+     "AMERICA": 130920817.1,
+     "ASIA": 116027059.35,
+     "INTERNAL": 36295353.61
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": {
+     "AFRICA": 129184261.64,
+     "ASIA": 116027059.35,
+     "EUROPE": 118595643.5,
+     "MIDDLE EAST": 127734241.42,
+     "AMERICA": 130920817.1
+    },
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": {
+     "EUROPE": 16176417342.982473,
+     "AFRICA": 20850622787.0,
+     "INTERNAL": 4371375268.0,
+     "MIDDLE EAST": 20086703137.0,
+     "AMERICA": 19890910999.0,
+     "ASIA": 18591755034.0
+    },
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q04": {
+  "gold": 137386.28138498162,
+  "variants": {
+   "clean": {
+    "trap": 137386.28138498162,
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": 148565.79789655918,
+    "affected": true,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": 137386.28138498162,
+    "affected": false,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": 137386.28138498162,
+    "affected": false,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": 137266.23708382525,
+    "affected": false,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": 134050.44265206062,
+    "affected": true,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": 137345.01587356793,
+    "affected": false,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": 137386.28138498162,
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": 144899.2767442861,
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q05": {
+  "gold": 1471.0,
+  "variants": {
+   "clean": {
+    "trap": 1471.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": 1471.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": 1471.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": 1471.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": 1471.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": 1471.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": 1511.0,
+    "affected": true,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": 1471.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": 1511.0,
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q06": {
+  "gold": 17964.0,
+  "variants": {
+   "clean": {
+    "trap": 17964.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": 19442.0,
+    "affected": true,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": 17964.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": 17964.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": 19645.0,
+    "affected": true,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": 17964.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": 19065.0,
+    "affected": true,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": 17964.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": 22555.0,
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q07": {
+  "gold": {
+   "1372": 5453514.15,
+   "1573": 5377999.65,
+   "961": 4921271.25,
+   "1885": 4870778.07,
+   "472": 4668894.34
+  },
+  "variants": {
+   "clean": {
+    "trap": {
+     "1372": 5453514.15,
+     "1573": 5377999.65,
+     "961": 4921271.25,
+     "1885": 4870778.07,
+     "472": 4668894.34
+    },
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": {
+     "895": 5832102.4,
+     "1372": 5768491.15,
+     "472": 5683413.14,
+     "1573": 5614798.88,
+     "961": 5475702.2
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": {
+     "562": 260596973.37,
+     "2026": 209393436.27,
+     "2398": 195727845.58,
+     "271": 184454051.01,
+     "1042": 184248891.71
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": {
+     "1372": 5453514.15,
+     "1573": 5377999.65,
+     "961": 4921271.25,
+     "1885": 4870778.07,
+     "472": 4668894.34
+    },
+    "affected": false,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": {
+     "1885": 5845507.33,
+     "961": 5803275.79,
+     "1372": 5756500.6,
+     "1573": 5755711.69,
+     "727": 5496603.22
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": {
+     "1573": 5377999.65,
+     "961": 4921271.25,
+     "1885": 4870778.069999999,
+     "1372": 4804948.797134499,
+     "472": 4668894.340000001
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": {
+     "900004": 8972285.01,
+     "900006": 8392706.65,
+     "900027": 7906028.13,
+     "900012": 7763659.85,
+     "900011": 7548136.08
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": {
+     "1372": 5453514.15,
+     "1573": 5377999.65,
+     "961": 4921271.25,
+     "1885": 4870778.07,
+     "472": 4668894.34
+    },
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": {
+     "562": 359240097.4000001,
+     "900015": 311396876.43,
+     "900013": 278056622.13,
+     "900004": 277933631.8600001,
+     "1042": 264252078.65999997
+    },
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q08": {
+  "gold": 0.049951986032300305,
+  "variants": {
+   "clean": {
+    "trap": 0.049951986032300305,
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": 0.04998643625037677,
+    "affected": false,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": 0.049951986032300305,
+    "affected": false,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": 0.049951986032300305,
+    "affected": false,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": 0.05008662560713034,
+    "affected": false,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": 0.049951986032300305,
+    "affected": false,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": 0.049954248701999694,
+    "affected": false,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": 2.594416193801833,
+    "affected": true,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": 2.4185288382372057,
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q09": {
+  "gold": {
+   "1": 48843472.69,
+   "2": 53120682.4,
+   "3": 53965255.28
+  },
+  "variants": {
+   "clean": {
+    "trap": {
+     "1": 48843472.69,
+     "2": 53120682.4,
+     "3": 53965255.28
+    },
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": {
+     "1": 48843472.69,
+     "2": 53120682.4,
+     "3": 53965255.28
+    },
+    "affected": false,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": {
+     "1": 4884347269.0,
+     "2": 5312068240.0,
+     "3": 5396525528.0
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": {
+     "1": 48843472.69,
+     "2": 53120682.4,
+     "3": 53965255.28
+    },
+    "affected": false,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": {
+     "1": 53377479.02,
+     "2": 57383936.71,
+     "3": 60380762.3
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": {
+     "1": 48006371.16280704,
+     "2": 51854550.38526302,
+     "3": 52717689.87859644
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": {
+     "1": 49774996.93,
+     "2": 55348407.55,
+     "3": 58608766.01
+    },
+    "affected": true,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": {
+     "1": 48843472.69,
+     "2": 53120682.4,
+     "3": 53965255.28
+    },
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": {
+     "1": 5356072464.350874,
+     "2": 5861166594.894734,
+     "3": 6421168750.912278
+    },
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q10": {
+  "gold": 19.50995866337034,
+  "variants": {
+   "clean": {
+    "trap": 19.50995866337034,
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": 19.618454512530803,
+    "affected": true,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": 19.50995866337034,
+    "affected": false,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": 19.104290080576664,
+    "affected": true,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": 19.799054992340924,
+    "affected": true,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": 19.50957401901672,
+    "affected": false,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": 18.307857200122953,
+    "affected": true,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": 19.50995866337034,
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": 18.392578592382897,
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q11": {
+  "gold": 19766.0,
+  "variants": {
+   "clean": {
+    "trap": 19766.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": 21796.0,
+    "affected": true,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": 19766.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": 19766.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": 21597.0,
+    "affected": true,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": 19766.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": 21013.0,
+    "affected": true,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": 19766.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": 25542.0,
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q12": {
+  "gold": -0.3140916568682317,
+  "variants": {
+   "clean": {
+    "trap": -0.3140916568682317,
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": -0.20932667325043175,
+    "affected": true,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": 9868.590834313178,
+    "affected": true,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": -0.3140916568682317,
+    "affected": false,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": 0.7423205963214219,
+    "affected": true,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": 0.3875028878274511,
+    "affected": true,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": -0.750669548034244,
+    "affected": true,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": -0.3140916568682317,
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": 9976.917681872246,
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q13": {
+  "gold": 32754076.5682,
+  "variants": {
+   "clean": {
+    "trap": 32754076.5682,
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": 35503861.0813,
+    "affected": true,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": 3275407656.82,
+    "affected": true,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": 32754076.5682,
+    "affected": false,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": 36227093.0285,
+    "affected": true,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": 31989070.225534976,
+    "affected": true,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": 34627084.2735,
+    "affected": true,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": 3275407656.82,
+    "affected": true,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": 405691953271.91284,
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q14": {
+  "gold": 379.0,
+  "variants": {
+   "clean": {
+    "trap": 379.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": 379.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": 379.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": 492.0,
+    "affected": true,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": 379.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": 379.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": 379.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": 379.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": 492.0,
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q15": {
+  "gold": 0.05012027956872731,
+  "variants": {
+   "clean": {
+    "trap": 0.05012027956872731,
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": 0.050075033765194336,
+    "affected": false,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": 0.05012027956872731,
+    "affected": false,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": 0.05012027956872731,
+    "affected": false,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": 0.05029557617714931,
+    "affected": false,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": 0.05012027956872731,
+    "affected": false,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": 0.0500873786407767,
+    "affected": false,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": 5.012027956872731,
+    "affected": true,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": 5.01743962385125,
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q16": {
+  "gold": 21801736.6,
+  "variants": {
+   "clean": {
+    "trap": 21801736.6,
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": 23631908.14,
+    "affected": true,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": 21801736.6,
+    "affected": false,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": 21801736.6,
+    "affected": false,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": 24036454.07,
+    "affected": true,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": 21325060.464827605,
+    "affected": true,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": 22735910.39,
+    "affected": true,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": 21801736.6,
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": 26843464.963103443,
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q17": {
+  "gold": 4571.0,
+  "variants": {
+   "clean": {
+    "trap": 4571.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": 4571.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": 4571.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": 4571.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": 4995.0,
+    "affected": true,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": 4571.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": 4852.0,
+    "affected": true,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": 4571.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": 5309.0,
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q18": {
+  "gold": 32560403.56,
+  "variants": {
+   "clean": {
+    "trap": 32560403.56,
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": 34413348.05,
+    "affected": true,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": 32560403.56,
+    "affected": false,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": 32560403.56,
+    "affected": false,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": 35926108.96,
+    "affected": true,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": 31896948.658214323,
+    "affected": true,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": 35398950.01,
+    "affected": true,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": 32560403.56,
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": 40550333.52571428,
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q19": {
+  "gold": 25.360676166224195,
+  "variants": {
+   "clean": {
+    "trap": 25.360676166224195,
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": 25.404732129458257,
+    "affected": false,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": 25.360676166224195,
+    "affected": false,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": 25.360676166224195,
+    "affected": false,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": 25.356557175823635,
+    "affected": false,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": 25.360676166224195,
+    "affected": false,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": 25.331221257026062,
+    "affected": false,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": 25.360676166224195,
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": 25.37059200683907,
+    "affected": false,
+    "repair_ok": true
+   }
+  }
+ },
+ "Q20": {
+  "gold": 606.0,
+  "variants": {
+   "clean": {
+    "trap": 606.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "duplicate_load": {
+    "trap": 606.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "unit_drift": {
+    "trap": 606.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "scd2_history": {
+    "trap": 773.0,
+    "affected": true,
+    "repair_ok": true
+   },
+   "soft_delete": {
+    "trap": 606.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "currency_mix": {
+    "trap": 606.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "test_accounts": {
+    "trap": 606.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "discount_scale": {
+    "trap": 606.0,
+    "affected": false,
+    "repair_ok": true
+   },
+   "combined": {
+    "trap": 773.0,
+    "affected": true,
+    "repair_ok": true
+   }
+  }
+ }
+}

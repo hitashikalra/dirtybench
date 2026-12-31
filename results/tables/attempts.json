@@ -1,0 +1,42 @@
+{
+ "llama3.1:8b|auto_profile": {
+  "n": 81,
+  "attempts": 0,
+  "attempt_correct": 0
+ },
+ "llama3.1:8b|base": {
+  "n": 81,
+  "attempts": 2,
+  "attempt_correct": 0
+ },
+ "llama3.1:8b|profile": {
+  "n": 81,
+  "attempts": 4,
+  "attempt_correct": 1
+ },
+ "llama3.1:8b|skeptic": {
+  "n": 81,
+  "attempts": 4,
+  "attempt_correct": 1
+ },
+ "qwen2.5:7b|auto_profile": {
+  "n": 81,
+  "attempts": 10,
+  "attempt_correct": 0
+ },
+ "qwen2.5:7b|base": {
+  "n": 81,
+  "attempts": 5,
+  "attempt_correct": 0
+ },
+ "qwen2.5:7b|profile": {
+  "n": 81,
+  "attempts": 11,
+  "attempt_correct": 2
+ },
+ "qwen2.5:7b|skeptic": {
+  "n": 81,
+  "attempts": 8,
+  "attempt_correct": 2
+ }
+}
